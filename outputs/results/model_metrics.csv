@@ -1,0 +1,6 @@
+Metric,Logistic Regression,Random Forest
+Accuracy,0.7168,0.6318
+Precision,0.7029,0.643
+Recall,0.7676,0.6204
+F1,0.7338,0.6315
+ROC-AUC,0.7774,0.7026

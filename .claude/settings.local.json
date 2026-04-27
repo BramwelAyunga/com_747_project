@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pandas as pd; df = pd.read_excel\\('data/raw/online_retail_II.xlsx', nrows=5\\); print\\('Shape:', df.shape\\); print\\('\\\\nColumns:', list\\(df.columns\\)\\); print\\('\\\\nFirst few rows:\\\\n', df.head\\(\\)\\)\")",
+      "Bash(venv/Scripts/python *)",
+      "Bash(venv/Scripts/pip install *)"
+    ]
+  }
+}
